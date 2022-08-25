@@ -1,3 +1,4 @@
 
+### category
 * [Built-in Functions](https://github.com/kawai8/python_tips/wiki/Built-in-Functions)
 * str
