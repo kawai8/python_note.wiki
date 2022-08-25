@@ -1,9 +1,3 @@
-# Built-in Functions
-### A
 
-### B
-
-
-
-### L
-len()
+* Built-in Functions
+* str
