@@ -11,7 +11,7 @@
 * [集合内包表記](https://github.com/kawai8/python_tips/blob/99e69fa410a07494bd0858c73179b8b1ef4162f8/list_comprehensions.py#L44-L47)
 * [内包表記内でフィルタ](https://github.com/kawai8/python_tips/blob/4f0915168ec2fae30138dda9ef648ee84c5398dd/list_comprehensions.py#L21-L24)
 * [ネストした内包表記](https://github.com/kawai8/python_tips/blob/4f0915168ec2fae30138dda9ef648ee84c5398dd/list_comprehensions.py#L27-L35)
-* []()
+* [文字列の置換](https://github.com/kawai8/python_tips/blob/cc0a4e4d7956e4b724a6a056281e022f68699229/string_methods.py#L34-L39)
 * []()
 * []()
 * []()
