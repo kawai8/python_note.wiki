@@ -12,7 +12,7 @@
 * [内包表記内でフィルタ](https://github.com/kawai8/python_tips/blob/main//list_comprehensions.py#L21-L24)
 * [ネストした内包表記](https://github.com/kawai8/python_tips/blob/main/list_comprehensions.py#L27-L35)
 * [文字列の置換](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L34-L39)
-* []()
+* [変換表に基づいて文字列を置換](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L42-L45)
 * []()
 * []()
 * []()
