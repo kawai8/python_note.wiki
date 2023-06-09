@@ -15,6 +15,7 @@
 * [変換表に基づいて文字列を置換](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L42-L45)
 * [検索文字列の最小のインデックスを取得](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L48-L51)
 * [検索文字列の最大のインデックスを取得](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L54-L57)
+* [検索文字列の最小のインデックスを取得(見つからない場合はValueError)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L59-L62)
 * [indexと要素のペアを取得](https://github.com/kawai8/python_tips/blob/main/built-in_functions/enumerate.py)
 * []()
 * []()
