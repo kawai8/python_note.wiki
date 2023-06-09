@@ -1,6 +1,6 @@
 * [1文字取得 (indexing)](https://github.com/kawai8/python_tips/blob/main/indexing.py)
 * [部分文字列を取得 (slicing)](https://github.com/kawai8/python_tips/blob/main/slicing.py)
-* [文字列を反転](https://github.com/kawai8/python_tips/blob/main/slicing.py#L29-L31)
+* [文字列を反転 (slicing)](https://github.com/kawai8/python_tips/blob/main/slicing.py#L29-L31)
 * [大文字に変換 (upper)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L5-L9)
 * [小文字に変換 (lower)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L12-L16)
 * [小文字を大文字、大文字を小文字に変換 (swapcase)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L19-L21)
