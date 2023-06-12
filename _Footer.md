@@ -7,7 +7,7 @@
 * [内包表記内でフィルタ](https://github.com/kawai8/python_tips/blob/main//list_comprehensions.py#L21-L24)
 * [ネストした内包表記](https://github.com/kawai8/python_tips/blob/main/list_comprehensions.py#L27-L35)
 * [indexと要素のペアを取得](https://github.com/kawai8/python_tips/blob/main/built-in_functions/enumerate.py)
-* []()
+* [文字列]()
 * []()
 
 ### String Methods
