@@ -9,7 +9,6 @@
 * [indexと要素のペアを取得](https://github.com/kawai8/python_tips/blob/main/built-in_functions/enumerate.py)
 * []()
 * []()
-* []()
 
 ### String Methods
 * [文字列の先頭の1文字を大文字、残りを小文字に変換 (capitalize)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L5-L8)
