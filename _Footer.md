@@ -12,7 +12,7 @@
 
 ### String Methods
 * [文字列の先頭の1文字を大文字、残りを小文字に変換 (capitalize)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L5-L8)
-* [文字列の出現回数を取得 (count)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L22-L25)
+* [文字列の出現回数を取得 (count)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L23-L26)
 * [検索文字列の最小のインデックスを取得 (find) 見つからない場合は-1](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L47-L49)
 * [検索文字列の最大のインデックスを取得 (index)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L106-L109)
 * [小文字に変換 (lower)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L196-L201)
