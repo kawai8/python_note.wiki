@@ -23,7 +23,7 @@
 * [小文字を大文字、大文字を小文字に変換 (swapcase)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L302-L305)
 * [各単語の先頭の1文字を大文字、残りを小文字に変換 (title)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L308-L311)
 * [変換表に基づいて文字列を置換 (translate)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L314-L317)
-* []()
+* [文字列に値を埋め込む](https://github.com/kawai8/python_note/blob/main/string_methods.py#L53-L97)
 * []()
 * []()
 * []()
