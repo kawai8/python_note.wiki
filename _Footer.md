@@ -16,6 +16,7 @@
 * [検索文字列の最小のインデックスを取得 (find) 見つからない場合は-1](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L47-L49)
 * [検索文字列の最大のインデックスを取得 (index)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L106-L109)
 * [小文字に変換 (lower)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L196-L201)
+* [大文字に変換 (lower)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L320-L325)
 * [文字列の置換 (replace)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L234-L239)
 * [検索文字列の最小のインデックスを取得 (rfind) 見つからない場合はValueError](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L242-L245)
 * [小文字を大文字、大文字を小文字に変換 (swapcase)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L302-L305)
