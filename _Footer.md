@@ -19,6 +19,7 @@
 * [検索文字列の最小のインデックスを取得 (find) 見つからない場合は-1を返す](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L47-L49)
 * [検索文字列の最大のインデックスを取得 (rfind) 見つからない場合は-1を返す](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L242-L245)
 * [検索文字列の最大のインデックスを取得 (index)見つからない場合はValueError](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L106-L109)
+* [検索文字列の最大のインデックスを取得 (rindex)見つからない場合はValueError](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L106-L109)
 * [小文字を大文字、大文字を小文字に変換 (swapcase)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L302-L305)
 * [各単語の先頭の1文字を大文字、残りを小文字に変換 (title)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L308-L311)
 * [変換表に基づいて文字列を置換 (translate)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L314-L317)
