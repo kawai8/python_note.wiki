@@ -24,7 +24,7 @@
 * [各単語の先頭の1文字を大文字、残りを小文字に変換 (title)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L308-L311)
 * [変換表に基づいて文字列を置換 (translate)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L314-L317)
 * [文字列埋め込み(format)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L53-L97)
-* []()
+* [先頭と末尾の指定文字を削除(strip)]()
 * []()
 * []()
 * []()
