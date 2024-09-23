@@ -28,7 +28,7 @@
 * [先頭から指定文字を削除(lstrip)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L211-L214)
 * [末尾から指定文字を削除(rstrip)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L279-L282)
 * [文字列の連結(join)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L184-L194)
-* []()
+* [文字列を調べる(is~)](https://github.com/kawai8/python_note/blob/main/is_method.md)
 * []()
 * []()
 * []()
