@@ -1,6 +1,6 @@
 ## [String Methods](https://github.com/kawai8/python_note/blob/main/string_methods.md)
 * [最初の文字を大文字に変換(capitalize)](https://github.com/kawai8/python_note/blob/main/capitalize_method.py)
-* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) [すべて小文字に変換(lower)]()
+* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) / [すべて小文字に変換(lower)]()
 * []()
 * []()
 * []()
