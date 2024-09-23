@@ -30,6 +30,8 @@
 * [文字列の連結(join)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L184-L194)
 * [文字列を調べる(is~)](https://github.com/kawai8/python_note/blob/main/is_method.md)
 * [文字列を指定文字で分割してリストを返す(split)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L213-L216)
+* [文字列を指定文字で右から分割してリストを返す(rsplit)]()
+* [文字列を改行で分割してリストを返す(splitlines)]()
 * []()
 * []()
 * []()
