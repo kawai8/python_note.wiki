@@ -10,7 +10,7 @@
 * [文字列埋め込み(f-string)](https://github.com/kawai8/python_tips/blob/main/f-string.py)
 * []()
 
-### String Methods
+### [String Methods](https://docs.python.org/3/library/stdtypes.html#string-methods)
 * [小文字に変換 (lower)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L196-L201)
 * [大文字に変換 (upper)](https://github.com/kawai8/python_note/blob/main/string_methods.py#L320-L325)
 * [文字列の置換 (replace)](https://github.com/kawai8/python_tips/blob/main/string_methods.py#L234-L239)
