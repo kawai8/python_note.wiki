@@ -5,10 +5,10 @@
 * [指定文字列の出現回数](https://github.com/kawai8/python_note/blob/main/count_method.py)
 * [指定のエンコーディングでエンコード](https://github.com/kawai8/python_note/blob/main/encode_method.py)
 * [指定の文字列で終わっているか調べる](https://github.com/kawai8/python_note/blob/main/endswith_method.py)
+* [タブを指定のスペース幅に変換](https://github.com/kawai8/python_note/blob/main/expandtabs_method.py)
 * []()
 * []()
 * []()
-
 
 ## uncategorized
 * [1文字取得 (indexing)](https://github.com/kawai8/python_tips/blob/main/indexing.py)
