@@ -4,7 +4,7 @@
 * [中央寄せ](https://github.com/kawai8/python_note/blob/main/center_method.py)
 * [指定文字列の出現回数](https://github.com/kawai8/python_note/blob/main/count_method.py)
 * [指定のエンコーディングでエンコード](https://github.com/kawai8/python_note/blob/main/encode_method.py)
-* [指定の文字列で終わっているかどうか](https://github.com/kawai8/python_note/blob/main/endswith_method.py)
+* [指定の文字列で終わっているか調べる](https://github.com/kawai8/python_note/blob/main/endswith_method.py)
 * []()
 * []()
 * []()
