@@ -7,7 +7,7 @@
 * [指定の文字列で終わっているか調べる](https://github.com/kawai8/python_note/blob/main/endswith_method.py)
 * [タブを指定のスペース幅に変換](https://github.com/kawai8/python_note/blob/main/expandtabs_method.py)
 * [指定文字列が見つかったインデックスを調べる](https://github.com/kawai8/python_note/blob/main/find_method.py)
-* []()
+* [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py)
 * []()
 
 ## uncategorized
