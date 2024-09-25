@@ -9,7 +9,6 @@
 * [指定文字列が見つかったインデックスを調べる(find) 見つからない場合は-1を返す](https://github.com/kawai8/python_note/blob/main/find_method.py)
 * [指定文字列が見つかったインデックスを調べる(find) 見つからない場合はValueError](https://github.com/kawai8/python_note/blob/main/index_method.py)
 * [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py) / [文字列に値を埋め込む(format_mapping)](https://github.com/kawai8/python_note/blob/main/format_map_method.py)
-
 * []()
 * []()
 * []()
