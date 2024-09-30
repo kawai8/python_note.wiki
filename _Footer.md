@@ -10,7 +10,7 @@
 * [指定文字列が見つかったインデックスを調べる(index) 見つからない場合はValueError](https://github.com/kawai8/python_note/blob/main/index_method.py)
 * [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py) / [文字列に値を埋め込む(format_mapping)](https://github.com/kawai8/python_note/blob/main/format_map_method.py)
 * [イテラブル文字列の連結(join)](https://github.com/kawai8/python_note/blob/main/join_method.py)
-* [文字列の先頭から指定文字を取り除く](https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
+* [文字列の先頭から指定文字を取り除く(lstrip)(https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
 * []()
 * []()
 * []()
