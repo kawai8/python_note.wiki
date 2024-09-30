@@ -1,6 +1,6 @@
 ## [String Methods](https://github.com/kawai8/python_note/blob/main/string_methods.md)
 * [最初の文字を大文字に変換(capitalize)](https://github.com/kawai8/python_note/blob/main/capitalize_method.py)
-* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) / [すべて小文字に変換(lower)]()
+* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) / [すべて小文字に変換(lower)](https://github.com/kawai8/python_note/blob/main/lower_method.py)
 * [中央寄せ(center)](https://github.com/kawai8/python_note/blob/main/center_method.py) / [左寄せ(ljust)](https://github.com/kawai8/python_note/blob/main/ljust_method.py)
 * [指定文字列の出現回数(count)](https://github.com/kawai8/python_note/blob/main/count_method.py)
 * [指定のエンコーディングでエンコード(encode)](https://github.com/kawai8/python_note/blob/main/encode_method.py)
