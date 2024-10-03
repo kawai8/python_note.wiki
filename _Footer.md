@@ -11,7 +11,7 @@
 * [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py) / [文字列に値を埋め込む(format_mapping)](https://github.com/kawai8/python_note/blob/main/format_map_method.py)
 * [イテラブル文字列の連結(join)](https://github.com/kawai8/python_note/blob/main/join_method.py)
 * [文字列の先頭から指定文字を取り除く(lstrip)](https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
-* []()
+* [変換表に従って置換(translate)]() / [変換表を作成(maketrans)](https://github.com/kawai8/python_note/blob/main/maketrans_method.py)
 * []()
 * []()
 * []()
