@@ -13,7 +13,7 @@
 * [文字列の先頭から指定文字を取り除く(lstrip)](https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
 * [変換表に従って置換(translate)]() / [変換表を作成(maketrans)](https://github.com/kawai8/python_note/blob/main/maketrans_method.py)
 * [セパレータで3分割する(partition)](https://github.com/kawai8/python_note/blob/main/partition_method.py)
-* []()
+* [指定の接頭語を削除(removeprefix)](https://github.com/kawai8/python_note/blob/main/removeprefix_method.py)
 * []()
 * []()
 * []()
