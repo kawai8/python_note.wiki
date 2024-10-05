@@ -15,7 +15,7 @@
 * [セパレータで3分割する(partition)](https://github.com/kawai8/python_note/blob/main/partition_method.py)
 * [指定の接頭語を削除(removeprefix)](https://github.com/kawai8/python_note/blob/main/removeprefix_method.py) / [指定の接尾語を削除(removesuffix)](https://github.com/kawai8/python_note/blob/main/removesuffix_method.py)
 * [文字列の一部を置換(replace)](https://github.com/kawai8/python_note/blob/main/replace_method.py)
-* []()
+* [文字列の最後から検索(rfind)](https://github.com/kawai8/python_note/blob/main/rfind_method.py)
 * []()
 * []()
 * []()
