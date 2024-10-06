@@ -9,6 +9,7 @@
 * [文字列の最初から検索(find) 見つからない場合は-1を返す](https://github.com/kawai8/python_note/blob/main/find_method.py)
 * [文字列の最後から検索(rfind) 見つからない場合は-1を返す](https://github.com/kawai8/python_note/blob/main/rfind_method.py)
 * [文字列の最初から検索(index) 見つからない場合はValueError](https://github.com/kawai8/python_note/blob/main/index_method.py)
+* [文字列の最後から検索(rindex) 見つからない場合はValueError](https://github.com/kawai8/python_note/blob/main/rindex_method.py)
 * [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py) / [文字列に値を埋め込む(format_mapping)](https://github.com/kawai8/python_note/blob/main/format_map_method.py)
 * [イテラブル文字列を連結する(join)](https://github.com/kawai8/python_note/blob/main/join_method.py)
 * [文字列の先頭から指定文字を取り除く(lstrip)](https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
