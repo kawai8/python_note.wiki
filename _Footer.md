@@ -14,7 +14,7 @@
 * [イテラブル文字列を連結する(join)](https://github.com/kawai8/python_note/blob/main/join_method.py)
 * [文字列の先頭から指定文字を取り除く(lstrip)](https://github.com/kawai8/python_note/blob/main/lstrip_method.py)
 * [変換表に従って置換(translate)]() / [変換表を作成(maketrans)](https://github.com/kawai8/python_note/blob/main/maketrans_method.py)
-* [セパレータで3分割する(partition)](https://github.com/kawai8/python_note/blob/main/partition_method.py)
+* [最初のセパレータで3分割する(partition)](https://github.com/kawai8/python_note/blob/main/partition_method.py) / [最後のセパレータで3分割する(rpartition)](https://github.com/kawai8/python_note/blob/main/rpartition_method.py)
 * [指定の接頭語を削除(removeprefix)](https://github.com/kawai8/python_note/blob/main/removeprefix_method.py) / [指定の接尾語を削除(removesuffix)](https://github.com/kawai8/python_note/blob/main/removesuffix_method.py)
 * [文字列の一部を置換(replace)](https://github.com/kawai8/python_note/blob/main/replace_method.py)
 * []()
