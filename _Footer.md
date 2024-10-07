@@ -12,6 +12,7 @@
 * [文字列の最後から検索(rindex) 見つからない場合はValueError](https://github.com/kawai8/python_note/blob/main/rindex_method.py)
 * [文字列に値を埋め込む(format)](https://github.com/kawai8/python_note/blob/main/format_method.py) / [文字列に値を埋め込む(format_mapping)](https://github.com/kawai8/python_note/blob/main/format_map_method.py)
 * [イテラブル文字列を連結する(join)](https://github.com/kawai8/python_note/blob/main/join_method.py)
+* [文字列の先頭と最後から指定文字を取り除く](https://github.com/kawai8/python_note/blob/main/strip_method.py)
 * [文字列の先頭から指定文字を取り除く(lstrip)](https://github.com/kawai8/python_note/blob/main/lstrip_method.py) / [文字列の最後から指定文字を取り除く(rstrip)](https://github.com/kawai8/python_note/blob/main/rstrip_method.py)
 * [変換表に従って置換(translate)]() / [変換表を作成(maketrans)](https://github.com/kawai8/python_note/blob/main/maketrans_method.py)
 * [最初のセパレータで3分割する(partition)](https://github.com/kawai8/python_note/blob/main/partition_method.py) / [最後のセパレータで3分割する(rpartition)](https://github.com/kawai8/python_note/blob/main/rpartition_method.py)
