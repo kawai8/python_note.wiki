@@ -21,8 +21,6 @@
 * [文字列の一部を置換(replace)](https://github.com/kawai8/python_note/blob/main/replace_method.py)
 * [セパレータで分割してリスト(split)](https://github.com/kawai8/python_note/blob/main/split_method.py) / [右から分割(rsplit)](https://github.com/kawai8/python_note/blob/main/rsplit_method.py) / [改行で分割(splitlines)](https://github.com/kawai8/python_note/blob/main/splitlines_method.py)
 * [0埋め(zfill)](https://github.com/kawai8/python_note/blob/main/zfill_method.py)
-* []()
-* []()
 
 ## uncategorized
 * [1文字取得 (indexing)](https://github.com/kawai8/python_tips/blob/main/indexing.py)
@@ -35,3 +33,5 @@
 * [ネストした内包表記](https://github.com/kawai8/python_tips/blob/main/list_comprehensions.py#L27-L35)
 * [indexと要素のペアを取得](https://github.com/kawai8/python_tips/blob/main/built-in_functions/enumerate.py)
 * [文字列埋め込み(f-string)](https://github.com/kawai8/python_tips/blob/main/f-string.py)
+* []()
+* []()
