@@ -1,7 +1,7 @@
 ## [String Methods](https://github.com/kawai8/python_note/blob/main/string_methods.md)
 * [最初の文字を大文字に変換(capitalize)](https://github.com/kawai8/python_note/blob/main/capitalize_method.py) / [小文字と大文字を入れ替える(swapcase)](https://github.com/kawai8/python_note/blob/main/swapcase_method.py)
-* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) / [すべて小文字に変換(lower)](https://github.com/kawai8/python_note/blob/main/lower_method.py) / [すべて大文字に変換(upper)](https://github.com/kawai8/python_note/blob/main/upper_method.py)
-* [単語の先頭文字を大文字に変換(title)](https://github.com/kawai8/python_note/blob/main/title_method.py)
+* [すべて小文字に変換(casefold)](https://github.com/kawai8/python_note/blob/main/casefold_method.py) / [すべて小文字に変換(lower)](https://github.com/kawai8/python_note/blob/main/lower_method.py)
+* [すべて大文字に変換(upper)](https://github.com/kawai8/python_note/blob/main/upper_method.py) / [単語の先頭文字を大文字に変換(title)](https://github.com/kawai8/python_note/blob/main/title_method.py)
 * [左寄せ(ljust)](https://github.com/kawai8/python_note/blob/main/ljust_method.py) / [中央寄せ(center)](https://github.com/kawai8/python_note/blob/main/center_method.py) / [右寄せ(rjust)](https://github.com/kawai8/python_note/blob/main/rjust_method.py)
 * [指定文字列の出現回数(count)](https://github.com/kawai8/python_note/blob/main/count_method.py)
 * [指定のエンコーディングでエンコード(encode)](https://github.com/kawai8/python_note/blob/main/encode_method.py)
@@ -20,7 +20,7 @@
 * [指定の接頭語を削除(removeprefix)](https://github.com/kawai8/python_note/blob/main/removeprefix_method.py) / [指定の接尾語を削除(removesuffix)](https://github.com/kawai8/python_note/blob/main/removesuffix_method.py)
 * [文字列の一部を置換(replace)](https://github.com/kawai8/python_note/blob/main/replace_method.py)
 * [セパレータで分割してリスト(split)](https://github.com/kawai8/python_note/blob/main/split_method.py) / [右から分割(rsplit)](https://github.com/kawai8/python_note/blob/main/rsplit_method.py) / [改行で分割(splitlines)](https://github.com/kawai8/python_note/blob/main/splitlines_method.py)
-* []()
+* [0埋め(zfill)](https://github.com/kawai8/python_note/blob/main/zfill_method.py)
 * []()
 * []()
 
